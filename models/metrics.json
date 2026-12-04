@@ -1,0 +1,15 @@
+{
+  "rows_total": 5000,
+  "used_text_embedding_features": true,
+  "positive_rate": 0.3208,
+  "baseline_logreg_test": {
+    "roc_auc": 0.743,
+    "pr_auc": 0.5866,
+    "f1": 0.506
+  },
+  "catboost_test": {
+    "roc_auc": 0.9309,
+    "pr_auc": 0.8526,
+    "f1": 0.7663
+  }
+}

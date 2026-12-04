@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+catboost_info/
